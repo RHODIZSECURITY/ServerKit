@@ -16,7 +16,7 @@ Flask-Cors==6.0.2
 
 # WebSocket support
 Flask-SocketIO==5.4.1
-python-socketio==5.14.0
+python-socketio==5.16.2
 python-engineio==4.11.2
 
 # System monitoring
