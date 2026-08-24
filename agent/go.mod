@@ -6,7 +6,7 @@ require (
 	fyne.io/systray v1.11.0
 	github.com/creack/pty v1.1.21
 	github.com/docker/docker v24.0.7+incompatible
-	github.com/gorilla/websocket v1.5.1
+	github.com/gorilla/websocket v1.5.3
 	github.com/shirou/gopsutil/v3 v3.24.1
 	github.com/spf13/cobra v1.8.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
